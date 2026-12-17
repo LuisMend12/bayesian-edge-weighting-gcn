@@ -1,0 +1,9 @@
+# Versions used for the paper (Python 3.11)
+torch==2.5.1
+torch-geometric==2.8.1
+deeprobust==0.2.11
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+networkx==3.6.1

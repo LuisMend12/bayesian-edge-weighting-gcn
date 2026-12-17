@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+project3/data/
+data/
+cora_figures/
+project3/slides/*.pdf
